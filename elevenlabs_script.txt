@@ -1,0 +1,32 @@
+TITLE: Galactic Vanguard - System Architect (Expanded 8s Version)
+TARGET DURATION: 40 Seconds
+
+INSTRUCTIONS: 
+Copy and paste each block below into ElevenLabs separately. 
+Generate 5 separate audio files (one for each video scene).
+Recommended Voice: "Callum", "Charlie", or "Brian" (Deep, Professional, Authoritative).
+
+---
+
+[CLIP 1: CHAOS (0:00 - 0:08)]
+"Is your data a strategic asset, or a chaotic mess that is holding you back? It is time to stop letting complexity drain your resources."
+
+---
+
+[CLIP 2: THE ARCHITECT (0:08 - 0:16)]
+"I am Del Rey Valmoria. I do not just fix bugs... I engineer systems. I build the permanent, scalable infrastructure your business deserves."
+
+---
+
+[CLIP 3: BLUEPRINT (0:16 - 0:24)]
+"From deploying advanced predictive analytics to building fully automated workflows... I design the precise, high-performance blueprints you need to thrive."
+
+---
+
+[CLIP 4: EXECUTION (0:24 - 0:32)]
+"You have the vision. I provide the architecture. I take your tangled operations and transform them into absolute clarity and efficiency."
+
+---
+
+[CLIP 5: VANGUARD (0:32 - 0:40)]
+"Don't settle for average. Join the Vanguard. Visit my profile today, and let us start engineering your future."

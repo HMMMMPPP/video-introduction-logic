@@ -1,0 +1,90 @@
+# Galactic Vanguard: AI Video Production Plan
+
+**Objective**: Create a 30-second "Mission Briefing" style video introduction that seamlessly matches your "Galactic Command" personal website theme.
+
+**Tools Required**:
+1.  **Script/Coordinator**: Google Gemini (Use the prompt below)
+2.  **Image Generator**: Google Imagen 3 (or Midjourney)
+3.  **Video Generator**: Google Veo (Image-to-Video mode)
+4.  **Editor**: CapCut / Premiere / Google Vids
+
+---
+
+## Part 1: The "Director Prompt"
+*Copy and paste the box below into Google Gemini to generate your specific assets.*
+
+```markdown
+I need to create a "Mission Briefing" style video introduction for my personal brand.
+Please act as my **Sci-Fi Video Director**.
+
+**My Persona:** Del Rey Valmoria (System Analyst & Aspiring Aeronautical Engineer).
+**My Brand:** "Galactic Command" – High-tech, military-style UI, space themes.
+**My Goal:** Funding my Aeronautical Engineering degree (represented as building a B-2 Stealth Bomber).
+
+**Task:**
+Generate a 30-second video script and the corresponding AI generation prompts following this exact storyboard:
+
+**Scene 1: System Initialization**
+- **Visual:** A futuristic "Galactic Command" HUD booting up. Blue/Cyan neon aesthetic. Text flashes: "UPLINK ESTABLISHED", "INTEL: DEL REY VALMORIA".
+- **Google Veo Motion Prompt:** "Digital glitch effect transitioning into a stable futuristic UI, camera zooming into the center screen."
+- **Imagen 3 Prompt:** "Futuristic sci-fi HUD interface, cyan and dark blue color palette, data streams, text 'SYSTEM ONLINE', high contrast, 8k, cinematic lighting."
+
+**Scene 2: The Operator (Profile)**
+- **Visual:** A cinematic shot of a young male "Operator" (Asian descent, professional) working at a high-tech multi-monitor setup in a dim, blue-lit room.
+- **Google Veo Motion Prompt:** "Slow dolly shot moving closer to the subject, focus on the intensity in their eyes, reflection of code on glasses."
+- **Imagen 3 Prompt:** "Cinematic shot of a male data analyst in a dark control room, blue rim light, working on holographic screens, cyberpunk aesthetic, photorealistic, 8k."
+
+**Scene 3: The Mission (Aeronautics)**
+- **Visual:** A wireframe blueprint of a B-2 Spirit Stealth Bomber rotating or being assembled piece by piece.
+- **Google Veo Motion Prompt:** "3D wireframe of a stealth bomber rotating slowly, glowing blueprint lines, schematic parts assembling."
+- **Imagen 3 Prompt:** "Glowing blue digital blueprint of a B-2 Spirit Stealth Bomber, grid background, engineering schematics, technical data labels, 8k resolution."
+
+**Scene 4: The Arsenal (Skills)**
+- **Visual:** Abstract visualization of "Workflow Automation" and "Data Intelligence". Nodes connecting rapidly like a neural network.
+- **Google Veo Motion Prompt:** "Fast-paced network nodes connecting, pulses of light traveling through data lines, camera flying through the network."
+- **Imagen 3 Prompt:** "Abstract data visualization, network nodes connecting, glowing fiber optics, concept of artificial intelligence and automation, deep blue and cyan."
+
+**Scene 5: Call to Join (Vanguard)**
+- **Visual:** The "Intel Bot" (from my website) or a mechanical eye opening/scanning, followed by text: "JOIN THE VANGUARD".
+- **Google Veo Motion Prompt:** "Precise mechanical camera lens zooming out, text 'JOIN THE VANGUARD' appearing with a cinematic flare."
+- **Imagen 3 Prompt:** "Close up of a high-tech robotic eye lens, reflection of a starfield, text overlay 'JOIN THE VANGUARD', cinematic, dramatic lighting."
+
+**Audio Direction:**
+- Suggest a "Hybrid Orchestral/Electronic" track (glitchy intro, building into an epic orchestral swell).
+- Voiceover Script (approx 60 words): "Transmission incoming. I am Del Rey Valmoria. System Analyst. Aspiring Aeronautical Engineer. My mission: Decrypting complex workflows and engineering the future. Join the Vanguard. Let's build the extraordinary."
+```
+
+---
+
+## Part 2: Execution Checklist
+
+### 1. Generate Keyframes (Images)
+*   Open **Google Gemini** (with Gemini Advanced) or your image generator.
+*   Run the **Imagen 3 Prompts** generated above.
+*   *Tip*: Generate 4 variations for each scene. Choose the one with the cleanest "Blue/Cyan" lighting to match your website's [GalacticCommand.css](file:///b:/website/personal-website/src/components/GalacticCommand.css).
+
+### 2. Animate (Image-to-Video)
+*   Open **Google Veo** (via VideoFX/Labs).
+*   Select **"Image to Video"**.
+*   Upload your Scene 1 Image.
+*   Paste the **Motion Prompt** for Scene 1.
+*   *Settings*: 
+    *   Duration: 4-6 seconds
+    *   Motion Intensity: Medium (5-7)
+    *   Seed: Fixed (optional, for consistency if re-rolling)
+
+### 3. Audio & Edit
+*   **Voiceover**: Use ElevenLabs or similar. Suggested Voice: "Deep, calm, authoritative male" (like a Commander).
+*   **Music**: Search for "Sci-Fi Trailer Music" or "Cyberpunk Ambient".
+*   **Assembly**: 
+    *   Cut Scene 1 to the sound of a "Power Up" SFX.
+    *   Cut the B-2 Bomber scene (Scene 3) to the musical swell/drop.
+    *   End with the "Join the Vanguard" text on screen for at least 3 seconds.
+
+---
+
+## Authentic Asset Option
+Since your website already has a 3D animated [IntelBot](file:///b:/website/personal-website/src/components/GalacticCommand.jsx#6-155) in [GalacticCommand.jsx](file:///b:/website/personal-website/src/components/GalacticCommand.jsx), considers capturing it directly:
+1.  Run your website locally (`npm run dev`).
+2.  Use **OBS Studio** to screen record the Intel Bot animation against the Starfield background.
+3.  Use this clip as your "Intro" or "Outro" for maximum authenticity.

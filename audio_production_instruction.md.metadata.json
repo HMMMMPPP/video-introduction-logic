@@ -1,0 +1,5 @@
+{
+  "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+  "summary": "A guide for finalizing the audio component of the video. It explains the distinction between Veo's native audio (SFX) and the required Voiceover (ElevenLabs). It maps the script segments to specific audio actions using free/AI tools.",
+  "updatedAt": "2025-12-09T13:18:40.958648Z"
+}

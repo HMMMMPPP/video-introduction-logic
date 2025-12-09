@@ -1,0 +1,112 @@
+{
+    "meta_data": {
+        "project_name": "Galactic Vanguard: System Architect",
+        "version": "4.0_Extended_Voiceover",
+        "target_model": "Google Veo 3.1",
+        "total_duration": "69s",
+        "fps": 24,
+        "aspect_ratio": "16:9"
+    },
+    "sequence": [
+        {
+            "id": "01_CHAOS",
+            "duration": 14,
+            "narrative": "The Problem: Data Overload",
+            "visuals": {
+                "subject": "Abstract Data Storm",
+                "action": "Thousands of red and orange data nodes colliding.",
+                "camera_movement": "Handheld Shaky Cam + Fast Pan Right (Speed: 8/10)"
+            },
+            "prompts": {
+                "text_to_image": "Cinematic shot of a chaotic digital storm, tangled red fiber optic cables, screaming data nodes, motion blur, red alert lighting, panic atmosphere, 8k, unreal engine 5 render.",
+                "image_to_video": "Camera shakes violently while panning right across a tangled mess of glowing red lines. The lines pulse erratically.",
+                "frames_to_video_transition": "START_OF_VIDEO"
+            },
+            "audio_layers": {
+                "sfx": "Loud digital static, glitch noises, red alert siren.",
+                "ambience": "Chaotic, intense cinematic sci-fi background, fast tempo.",
+                "voiceover": "In the digital age, data isn't just noise. It's a storm. Overwhelmed systems. Fragile dependencies. A constant state of reaction, fighting fires that never seem to go out. Is your infrastructure an asset... or a liability?"
+            }
+        },
+        {
+            "id": "02_CONTROL",
+            "duration": 14,
+            "narrative": "The Architect: Bringing Order",
+            "visuals": {
+                "subject": "Del Rey (The System Architect)",
+                "action": "Standing calm, turning chaos into order.",
+                "camera_movement": "Stabilizes instantly -> Dolly Zoom (Vertigo)"
+            },
+            "prompts": {
+                "text_to_image": "Medium close-up of a confident Asian male system architect, standing in a futuristic command center. Red lights fading in background, bright cyan light illuminating his face.",
+                "image_to_video": "Slow motion dolly zoom on the subject's face. The red background lights shut off, replaced by a stable, glowing cyan hue.",
+                "frames_to_video_transition": "Seamlessly morph the chaotic red data lines from the previous frame into the background of this high-tech command center. The camera pan from the previous shot slows down and locks onto the subject. The red lighting dissolves into cool cyan."
+            },
+            "audio_layers": {
+                "sfx": "Power down sound, sudden silence, low hum.",
+                "ambience": "Calm, controlled futuristic drone, stabilizing.",
+                "voiceover": "I am Del Rey Valmoria. And I don't just patch the cracks. I see the architecture beneath the chaos. Where others see confusion, I see patterns waiting to be aligned. A true System Architect doesn't just maintain... we command."
+            }
+        },
+        {
+            "id": "03_BLUEPRINT",
+            "duration": 14,
+            "narrative": "The Method: Precision Engineering",
+            "visuals": {
+                "subject": "B-2 Spirit Wireframe",
+                "action": "Parts snapping into grid.",
+                "camera_movement": "Orbital Arc (Left to Right)"
+            },
+            "prompts": {
+                "text_to_image": "Macro shot of a glowing blue 3D wireframe blueprint (B-2 Stealth Bomber wing). White grid lines. holographic material.",
+                "image_to_video": "The wireframe parts fly in from the edges and snap together into a solid structure. The camera orbits slowly around the assembling model.",
+                "frames_to_video_transition": "Transition from the command center view into a holographic projection. The System Architect's face fades out as the digital blueprint wireframes materialize in the foreground. Maintain the same blue/cyan color palette for continuity."
+            },
+            "audio_layers": {
+                "sfx": "Mechanical snapping, precision clicking, servo motors.",
+                "ambience": "Technical, rhythmic, high-tech engineering background.",
+                "voiceover": "It starts with the blueprint. Precision engineering. Automated workflows. Predictive analytics. Every line of code, every database schema, every API integration is designed with specific intent. We build for scale. We build for stability."
+            }
+        },
+        {
+            "id": "04_EXECUTION",
+            "duration": 14,
+            "narrative": "The Result: Clarity & Intelligence",
+            "visuals": {
+                "subject": "Galactic Command Dashboard",
+                "action": "Data nodes connecting rapidly.",
+                "camera_movement": "Fly-through (Drone style)"
+            },
+            "prompts": {
+                "text_to_image": "Wide shot of a massive holographic data dashboard in a void. Charts rising, nodes connecting. 'Galactic Command' interface style.",
+                "image_to_video": "Camera flies forward through the holographic interface. Numbers count up rapidly. Graphs extend smoothly.",
+                "frames_to_video_transition": "The B-2 blueprint scales down and becomes a node within a larger dashboard. The camera accelerates, flying INTO the data network. Seamless flow from the object view to the immersive environment view."
+            },
+            "audio_layers": {
+                "sfx": "Data stream rushing, rapid beeping, swish effects.",
+                "ambience": "Fast-paced, driving cybernetic rhythm.",
+                "voiceover": "This is what happens when complexity yields to clarity. Bottlenecks vanish. Efficiency scales. Your data becomes intelligence. Your operations become a weapon. This isn't just development. This is evolution."
+            }
+        },
+        {
+            "id": "05_VANGUARD",
+            "duration": 13,
+            "narrative": "Call to Action",
+            "visuals": {
+                "subject": "Intel Bot / Branding",
+                "action": "Text reveal.",
+                "camera_movement": "Rack Focus"
+            },
+            "prompts": {
+                "text_to_image": "Close up of a high-tech spherical drone (Intel Bot) with a glowing cyan eye. Text overlay 'DEL REY VALMORIA'.",
+                "image_to_video": "The robotic eye iris dilates. The text 'DEL REY VALMORIA' slides out. Cinematic lens flare sweeps across.",
+                "frames_to_video_transition": "The dashboard data streams converge to form the robotic eye of the Intel Bot. A high-tech 'implosion' effect transitions the wide data view into a tight macro shot of the lens. Smooth rack focus to the text."
+            },
+            "audio_layers": {
+                "sfx": "Mechanical lens focusing, heavy metallic impact, sub-bass drop.",
+                "ambience": "Epic, triumphant cinematic swell.",
+                "voiceover": "Don't settle for the status quo. Join the Vanguard. Let's stop fixing the past... and start engineering the future. I'm Del Rey Valmoria. Let's build the extraordinary."
+            }
+        }
+    ]
+}
